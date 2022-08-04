@@ -13,5 +13,3 @@ To replicate the experiments from our paper [1], run (for WN18RR):
 ```
 python main.py --dataset "wn18rr" --batch_size 256 --dim 100 --lr 0.005
 ```
-
-Note that IRENE performs an expensive compilation step the first time a computational graph is executed. This can take several minutes to complete.
