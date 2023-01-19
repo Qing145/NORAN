@@ -1,6 +1,6 @@
 # Inductive Knowledge Graph Completion with Relation Network
 
-Pytorch-based implementation of IRENE, and the description of the model and the results can be found in the paper: "Infomax RElation NEtwork For Inductive Knowledge Graph Completion" [1].
+Pytorch-based implementation of NORAH, and the description of the model and the results can be found in the paper: "Infomax Relation Hypergraph For Inductive Knowledge Graph Completion" [1].
 
 ## Requirements
 
